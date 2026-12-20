@@ -1,0 +1,23 @@
+{
+  "hausbudget": {
+    "versionCode": 4,
+    "versionName": "4.0",
+    "url": "https://github.com/malali01011997-arch/Haus-Budget-M.A/releases/download/M.A/HausBudget-MA-v4.apk",
+    "minVersion": 4,
+    "maintenance": false,
+    "message": {
+      "ar": "",
+      "de": "",
+      "en": "",
+      "fr": "",
+      "uk": ""
+    },
+    "notes": {
+      "ar": "تحسينات جديدة: التحقق من التحديثات عند كل تشغيل، ورسائل مهمة داخل التطبيق، وحماية من النسخ القديمة.",
+      "de": "Neu: Update-Prüfung bei jedem Start, wichtige Nachrichten in der App und Schutz vor veralteten Versionen.",
+      "en": "New: update check on every launch, important in-app messages, and protection against outdated versions.",
+      "fr": "Nouveau : vérification des mises à jour à chaque lancement, messages importants dans l'application et protection contre les anciennes versions.",
+      "uk": "Нове: перевірка оновлень під час кожного запуску, важливі повідомлення в застосунку та захист від застарілих версій."
+    }
+  }
+}
